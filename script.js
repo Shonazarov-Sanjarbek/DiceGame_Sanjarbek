@@ -45,7 +45,7 @@ btnHold.addEventListener('click', () => {
     if(gameOver){
     score[activePlayer] += currentScore // bu orqali pasda to'plangan qiymatlarni tepadagi hisobga qo'shib beradi
     document.getElementById(`score--${activePlayer}`).textContent = score[activePlayer] // qo'shgan hisobni ekranda chiqarib beradi.
-    if (score[activePlayer] >= 10) {
+    if (score[activePlayer] >= 100) {
         document.querySelector(`.player--${activePlayer}`).classList.add('player--winner')
         gameOver = false
     }else(
